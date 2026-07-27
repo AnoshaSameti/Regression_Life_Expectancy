@@ -11,7 +11,7 @@ The objective is to predict the **Life Expectancy** of a country using the **Lif
 
 ---
 
-## Project Overview
+## 🎯 Project Overview
 
 The project is divided into two main parts:
 
@@ -36,7 +36,7 @@ Main steps include:
 
 ---
 
-### Part 2 – Single Variable Polynomial Regression
+### 🛠 Part 2 – Single Variable Polynomial Regression
 
 A nonlinear regression model is implemented using one input feature (**Adult Mortality**) to predict life expectancy.
 
@@ -61,7 +61,7 @@ The project includes:
 
 ---
 
-## Dataset
+## 📊 Dataset
 
 The dataset contains health, economic, and demographic indicators collected from countries around the world.
 
@@ -85,7 +85,7 @@ Target Variable:
 
 ---
 
-## Learning Objectives
+## 🎓 Learning Objectives
 
 This project demonstrates:
 
@@ -101,7 +101,7 @@ This project demonstrates:
 
 ---
 
-## Notes
+## 💭 Notes
 
 - The multiple linear regression model is implemented entirely from scratch.
 - Only `LabelEncoder` from Scikit-learn is used for encoding categorical data.
