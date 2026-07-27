@@ -1,6 +1,10 @@
 # Regression_Life_Expectancy
 # Life Expectancy Prediction using Linear & Polynomial Regression
 
+[![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org/)
+[![NumPy](https://img.shields.io/badge/Library-NumPy-orange)](https://numpy.org/)
+[![Pandas](https://img.shields.io/badge/Library-Pandas-brightgreen)](https://pandas.pydata.org/)
+
 This project implements **Multiple Linear Regression** and **Single-Variable Polynomial Regression** from scratch using **NumPy** and **Pandas**, without relying on machine learning libraries such as Scikit-learn's regression models.
 
 The objective is to predict the **Life Expectancy** of a country using the **Life Expectancy Dataset**.
